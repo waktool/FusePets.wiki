@@ -40,6 +40,9 @@ The following are recommended for the macro.
 
 # Using the Macro
 
+## Configuring the Macro
+Basic configuration is completed in the `Settings.ini` file. Any changes made to this file take effect immediately.
+
 ## Running the Macro
 1. Load Pet Simulator 99.
 2. Navigate to the Supercomputer.
@@ -60,8 +63,3 @@ The following are recommended for the macro.
 | --- | --- | --- |
 | Pause | Button | Pauses the macro |
 | Wiki | Button | Opens this wiki |
-
-# User Configuration
-
-## Basic Configuration
-Basic configuration is completed in the `Settings.ini` file. Any changes made to this file take effect immediately.
