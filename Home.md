@@ -49,7 +49,7 @@ Basic configuration is completed in the `Settings.ini` file. Any changes made to
 3. Run the macro.
 
 > [!NOTE]  
-> Do not rotate the camera. It can be zoomed in and out but any rotation will cause any movement to certain areas to fail.
+> Do not rotate the camera. It can be zoomed in and out, but any rotation will cause any movement to certain areas to fail.
 
 # Hot Keys
 | Key | Function |
