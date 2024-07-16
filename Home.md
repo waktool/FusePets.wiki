@@ -45,8 +45,11 @@ Basic configuration is completed in the `Settings.ini` file. Any changes made to
 
 ## Running the Macro
 1. Load Pet Simulator 99.
-2. Navigate to the Supercomputer.
+2. Navigate to the Supercomputer in World 3.
 3. Run the macro.
+
+> [!NOTE]  
+> Do not rotate the camera. It can be zoomed in and out but any rotation will cause any movement to certain areas to fail.
 
 # Hot Keys
 | Key | Function |
